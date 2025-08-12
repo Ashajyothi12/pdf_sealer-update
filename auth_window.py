@@ -462,6 +462,7 @@ class AuthWindow:
 
             self.root.destroy()
             self.on_success()
+            self.root.after(100, lambda: check_for_updates(current_version="1.0"))
 
         except Exception as e:
             error_msg = str(e)
