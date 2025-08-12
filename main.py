@@ -95,7 +95,7 @@ def fetch_trial_count_from_server(user_id):
             print("Error fetching trial count:", e)
             return 0
         
-CURRENT_VERSION = "1.0" 
+CURRENT_VERSION = "2.0" 
 class ProfessionalSealApp:
     def __init__(self, root):
         self.root = root
